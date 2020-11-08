@@ -1,3 +1,7 @@
+When Wilhelm gets bored, he writes. 
+
+When Wilhelm is really bored, he gets up and persuade his friends to write together.
+
 ### **Languages**
 
 [English](https://github.com/wilhelmli/wilhelmli.github.io/wiki/en)
