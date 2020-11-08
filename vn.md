@@ -14,10 +14,6 @@ Li Haojiang (Wilhem) lớn lên tại [Zhanjang](https://vi.wikipedia.org/wiki/T
 
 Li đã theo học các trường công lập và tư lập ở Quảng Đông, Trung Quốc, cho đến khi lên Trung học cơ sở. Ấn tượng đầu tiên của Li với người khác thường là cởi mở và năng động. Tuy nhiên, sự thật còn hơn cả những gì ta nhìn thấy. Li thực sự là một người khá nhút nhát với nỗi lo lắng xã hội. Lớn lên ở Trung Quốc, Li chưa bao giờ có nhiều bạn bè. Thay vì buồn vì đôi khi Li ăn trưa một mình, Li dành nhiều thời gian hơn để nghiên cứu động lực xã hội của những người xung quanh. Nhiều người đã gợi ý rằng với các điều kiện sức khỏe của Li về [Rối loạn tăng động tập trung (ADHD)](https://vi.wikipedia.org/wiki/R%E1%BB%91i_lo%E1%BA%A1n_t%C4%83ng_%C4%91%E1%BB%99ng_gi%E1%BA%A3m_ch%C3%BA_%C3%BD), Li đã gặp khó khăn trong việc biểu diễn trong các lớp học và kết bạn. Việc thiếu giao tiếp xã hội đã thu hẹp khả năng đối mặt với những lời chỉ trích của anh, điều này sau này trở thành vấn đề nan giải khi anh ra nước ngoài.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d8c7325-ad14-4f07-bf00-f3479e893163/IMG_3623.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d8c7325-ad14-4f07-bf00-f3479e893163/IMG_3623.jpg)
-
-Li lúc ở trường mẫu giáo, không rõ ngày tháng
-
 ## Học Vấn
 
 ### **C**uộc sống ban đầu ở Canada.
@@ -90,7 +86,7 @@ Li cũng sẽ nhận các dự án bên ngoài như một sự trốn thoát khi
 
 ## Tác phẩm
 
-## Âm nhạc
+### Âm nhạc
 
 Create Your Own Reality soundtrack nhạc
 
@@ -98,6 +94,6 @@ Create Your Own Reality soundtrack nhạc
 
 ## Tượng điêu khắc
 
-### Sum-Calculator
+Sum-Calculator
 
-### Sum-Pencil
+Sum-Pencil
