@@ -1,1 +1,12 @@
 Chinese industrial designer, entrepreneur, and artist
+---
+
+This is a [Chinese name](https://en.wikipedia.org/wiki/Chinese_name); the [family name](https://en.wikipedia.org/wiki/Chinese_surname) is [Li](https://en.wikipedia.org/wiki/Li_(surname_%E6%9D%8E)).
+
+**Haojiang Li** (Chinese: **李镐江**; pinyin: Lǐ Hàojiāng, English pronunciation; born July 28, 1997), alias **Wilhelm,** is a Chinese industrial designer based in Vancouver, BC Canada. Li is known for his project [HALT CREATION](https://www.notion.so/HALT-CREATION-d82c4a4b6e1b4d8b9c72ca92ed642e6f), an outlet of futuristic design ideas. In December 2019, Li graduated with a BA in [Economics](https://en.wikipedia.org/wiki/Economics) from [University of Victoria](https://en.wikipedia.org/wiki/University_of_Victoria), the class of 2020. 
+
+Currently, Li is residing in [Brandenburg, Germany](https://en.wikipedia.org/wiki/Brandenburg) working on multiple projects while preparing a portfolio for Masters in [Architecture](https://en.wikipedia.org/wiki/Architecture) and [Economics](https://en.wikipedia.org/wiki/Economics).
+# Childhood
+Haojiang Li (Wilhelm) grew up in a city in the [Guangdong](https://en.m.wikipedia.org/wiki/Guangdong) province called [Zhanjiang](https://en.m.wikipedia.org/wiki/Zhanjiang). In history, it was called Guangzhouwan, as it is southwest city of [Guangzhou](https://en.wikipedia.org/wiki/Guangzhou) on an inlet of the [South China Sea](https://en.m.wikipedia.org/wiki/South_China_Sea). The region was still a small fishing port when it was occupied by the French in 1898.
+
+Li attended a mix of public [schools](https://en.wikipedia.org/wiki/Education_in_China) and private schools in Guangdong, China up to middle school. The first impression of Li to other people is usually outgoing and active. However, the truth is more than meets the eye. Li was actually a rather shy person with social anxiety. Growing up in China, Li never had a lot of friends. Rather than being upset that Li sometimes ate lunch alone, Li spent more time to study the social dynamics of people around him. Many have suggested that with Li's [medical conditions](https://www.notion.so/wilhelmli/Wilhelm-s-Wiki-dae9630503fb4b2f92ba6b69a10df606#60a2cc96a8684d5cbe2908030e2a1d93) of [Attention deficit hyperactivity disorder (ADHD)](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder), Li had a hard time performing in classes and making friends. Lack of social interactions narrowed his ability to confront criticisms, which later on became problematic when he went abroad.
