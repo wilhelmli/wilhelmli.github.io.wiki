@@ -1,3 +1,4 @@
+# Li Haojiang
 Chinese industrial designer, entrepreneur, and artist
 #
 This is a [Chinese name](https://en.wikipedia.org/wiki/Chinese_name); the [family name](https://en.wikipedia.org/wiki/Chinese_surname) is [Li](https://en.wikipedia.org/wiki/Li_(surname_%E6%9D%8E)).
