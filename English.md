@@ -1,6 +1,6 @@
 # Li Haojiang
 Chinese industrial designer, entrepreneur, and artist
-#
+
 This is a [Chinese name](https://en.wikipedia.org/wiki/Chinese_name); the [family name](https://en.wikipedia.org/wiki/Chinese_surname) is [Li](https://en.wikipedia.org/wiki/Li_(surname_%E6%9D%8E)).
 
 **Haojiang Li** (Chinese: **李镐江**; pinyin: Lǐ Hàojiāng, English pronunciation; born July 28, 1997), alias **Wilhelm,** is a Chinese industrial designer based in Vancouver, BC Canada. Li is known for his project [HALT CREATION](https://www.notion.so/HALT-CREATION-d82c4a4b6e1b4d8b9c72ca92ed642e6f), an outlet of futuristic design ideas. In December 2019, Li graduated with a BA in [Economics](https://en.wikipedia.org/wiki/Economics) from [University of Victoria](https://en.wikipedia.org/wiki/University_of_Victoria), the class of 2020. 
