@@ -69,8 +69,8 @@ Grazie allo sviluppo della tecnologia e mezzi di trasporto del 21 secolo, é div
 
 Attualmente, Li sta continuando a sviluppare la sua attività commerciale di consulenza e lavorare come assistente didattico in [Fürstenwalde](https://en.wikipedia.org/wiki/F%C3%BCrstenwalde), Brandenburg Germany. Il suo obiettivo del 2020-2023 é quello di ottenere un Master in Architettura ed Economia in Europa, continuando a sviluppare nello stesso tempo il suo business all'estero.
 
-### Hobbies
-<a href="https://willi.uk"><img align="right" width="150" alt="Li at a triathlon event at University of British Columbia, 2019" 
+### Hobby
+<a href="https://willi.uk"><img align="" width="300" alt="Li at a triathlon event at University of British Columbia, 2019" 
 title="Li at a triathlon event at University of British Columbia, 2019" src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/Wiki/IMG_7846.jpg"></a>
 
 Sebbene Li abbia cominciato a giocare a rugby alle superiori in Canada, Li ha raramente avuto la possibilità di giocare sul campo a cause delle sue performance mediocri e all'incapacità di giocare  con il resto della squadra. 
