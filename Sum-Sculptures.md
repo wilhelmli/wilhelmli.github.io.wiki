@@ -1,4 +1,4 @@
-<p>Produced in Vancouver, BC Canada as part of the legacy project [Create Your Own Reality](https://github.com/wilhelmli/wilhelmli.github.io/wiki/create-your-own-reality-artshow) interactive art show.</p>
+<p>Produced in Vancouver, BC Canada as part of the legacy project [Create Your Own Reality](https://github.com/wilhelmli/wilhelmli.github.io/wiki/Create-Your-Own-Reality) interactive art show.</p>
 
 <p><a href="https://willi.uk"><img align="left" width="200" alt="Sum-Calculator, 2020" title="Sum-Calculator, 2020" src="https://lh3.googleusercontent.com/pw/ACtC-3c00s0PAGpQd09ARMgt5qM1nBtNwquTyZMsevm7sgyCl8FTYL7OqA4-MIo8SPCZfN78Ok58c4FhO4JzucRFhCBDozOMIUCGXLaruewab9CI4lqBR9Cqu4NgFJfYfSuMDTbYaZqZpos0EZo8OdWr3f2i=w1036-h1294-no?authuser=0"></a>
 <a href="https://willi.uk"><img align="left" width="200" alt="Sum-Pencil, 2020" title="Sum-Pencil, 2020" src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/Wiki/CD2A83B7-4377-4795-8D14-06719662D9B2.png"></a></p>
