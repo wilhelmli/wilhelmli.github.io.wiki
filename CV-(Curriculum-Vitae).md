@@ -1,6 +1,4 @@
-## Curriculum Vitae (CV)
-Deutsch/ English
-|<br>Li Haojiang (Wilhelm)<br><br>|willi.uk|
+|<br> <br><br>| Last updated on 20 November, 2020. |
 |-|-|
 |**Zur Person**<br>Profile||
 | Name: | Haojiang (Wilhelm) Li |
@@ -23,4 +21,3 @@ Deutsch/ English
 | Sprachen | Deutsch (B2), English (Gut/ Fluent), Mandarin (Muttersprache/ Native), Kantonesisch (Muttersprache/ Native) |
 | EDV | Windows, Mac, Microsoft Office, EViews, R-Studio, Final Cut Pro, Ableton Live, Logic Pro, Adobe Creative Cloud, Java, Html, Css |
 |||
-Last updated on 20 November, 2020.
