@@ -1,6 +1,6 @@
 # LI. WILHELM (HAOJIANG)
 
-<a href="https://willi.uk"><img align="left" width="200" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/wilhelm.png"></a>
+<a href="https://willi.uk"><img align="left" width="180" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/wilhelm.png"></a>
 
 This is a [Chinese name](https://en.wikipedia.org/wiki/Chinese_name); the [family name](https://en.wikipedia.org/wiki/Chinese_surname) is [Li](https://en.wikipedia.org/wiki/Li_(surname_%E6%9D%8E)).
 
