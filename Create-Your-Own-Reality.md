@@ -28,11 +28,11 @@ MacLaurin Building
 A. Wilfrid Johns Gallery
 
 ### Interactive exhibition
-From Monday - Wednesday, September 23rd - 25th, 
-in front of McPherson Library/Petch fountain
+From Monday - Wednesday, September 23rd to 25th, 
+in front of McPherson Library/ Petch fountain
 
-From Thursday-Friday, September 25th - 30th, 
-in front of the SUB(Student Union Building)
+From Thursday-Friday, September 25th to 30th, 
+in front of the SUB (Student Union Building)
 
 ## Artworks
 <a href="https://willi.uk"><img align="" width="500" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/halt-creation-01-08-2020-page-8-1488x1150.png"></a>
@@ -46,9 +46,9 @@ in front of the SUB(Student Union Building)
 
 ## Promotion Materials
 ### Punchcard brochure, Victoria (2019)
-Each brochure used in CYOR only uses half a piece of paper(letter size). The stamp system reduced the waste of paper and encouraged student to participate.
+Each brochure used in CYOR only uses half a piece of paper(letter size). The stamp system was designed to reduce the waste of paper and encouraged student to participate with fun activities. However, the system was later proven to be inefficient.
 <a href="https://willi.uk"><img align="" width="300" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/img-5677-896x1244.png"></a>
 
 ## Event Merchandise
-Official event merchandises for Create Your Own Reality. 10% of the proceeds will be donated to Canadian Cancer Society, provides funding to support cancer research.
+Official event merchandises for Create Your Own Reality. 10% of the proceeds will be donated to [Canadian Cancer Society](https://en.wikipedia.org/wiki/Canadian_Cancer_Society), provides funding to support cancer research.
 <a href="https://willi.uk"><img align="" width="300" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/img-5734-900x1125.jpg"></a>
