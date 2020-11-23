@@ -1,8 +1,8 @@
 <a href="https://willi.uk"><img align="right" width="400" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/wil%2Band%2Bhis%2Bcyor%2Bsculptures-1-1000x668.jpg"></a>
 # Create Your Own Reality (Exhibition)
-During September 20th to 30th of 2019 at University of Victoria, Canada
+An interactive [art show](https://en.wikipedia.org/wiki/Art_exhibition) during September 20th to 30th of 2019 at the [University of Victoria](https://en.wikipedia.org/wiki/University_of_Victoria), [Canada](https://en.wikipedia.org/wiki/Canada)
 
-**Create Your Own Reality (CYOR)** is an interactive art show organized by Wilhelm(Haojiang) Li in 2019. It summaries all projects of HALT CREATION in the years of 2018,2019,and 2020. It represents a series of deep introspections on the integration of social media in our lives and social conflicts in the globe. The core idea of this interactive art show is its interactive nature. During the events, not only the audience can visually see the artworks, but can also contribute to the artwork, adding their own unique touch to its final form.
+**Create Your Own Reality (CYOR)** is an interactive art show organized by [Haojiang Li](https://github.com/wilhelmli/wilhelmli.github.io/wiki/en) in 2019. It summaries all projects of HALT CREATION in the years of 2018,2019,and 2020. It represents a series of deep introspections on the integration of social media in our lives and social conflicts in the globe. The core idea of this interactive art show is its interactive nature. During the events, not only the audience can visually see the artworks, but can also contribute to the artwork, adding their own unique touch to its final form.
 
 ## Theme
 The theme of the art show is the integration of social media in our lives and culture diversity. There are fun interactive activities such as mural painting and origami constructions for students. During that week, there will be also interesting sculptures created for CYOR.
