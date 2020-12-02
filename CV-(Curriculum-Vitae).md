@@ -6,7 +6,7 @@
 | Geburtsort/ Birth place:  | China |
 | Nationalität/ Nationality:  | Chinesisch/ Chinese |
 | Familienstand/ Marital status:  | Ledig/ Single |
-| Adresse/ Address:<br><br><br><br> | Wladimir Komarow Str. 9 <br>Fürstenwalde/Spree <br>15517 Brandenburg <br>Deutschland |
+| Adresse/ Address:<br><br><br><br> | 50 McCaul St. <br>Toronto <br>M5T 0B6 Ontario <br>Canada |
 | Telefon/ Phone: | +49 (0)162 5114995 |
 | E-Mail: | wilhelm.li@yahoo.com |
 |**Berufserfahrung**<br>Work Experience|
@@ -18,6 +18,6 @@
 | 09/2016 - 12/2019 | BA Wirtschaft/ Economics, University of Victoria |
 | 05/2019 - 05/2019 <br>05/2017 - 06/2017 |Canadian Summer School In Germany, St. Mary’s University, Kassel<br><br> |
 |**Sonstiges**<br>Skills|  |
-| Sprachen | Deutsch (B2), English (Gut/ Fluent), Mandarin (Muttersprache/ Native), Kantonesisch (Muttersprache/ Native) |
+| Sprachen/ Language | Deutsch (B2), English (Gut/ Fluent), Mandarin (Muttersprache/ Native), Kantonesisch (Muttersprache/ Native) |
 | EDV | Windows, Mac, Microsoft Office, EViews, R-Studio, Final Cut Pro, Ableton Live, Logic Pro, Adobe Creative Cloud, Java, Html, Css |
 |||
