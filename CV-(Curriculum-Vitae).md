@@ -21,3 +21,17 @@
 | Sprachen/ Language | Deutsch (B2), English (Gut/ Fluent), Mandarin (Muttersprache/ Native), Kantonesisch (Muttersprache/ Native) |
 | EDV | Windows, Mac, Microsoft Office, EViews, R-Studio, Final Cut Pro, Ableton Live, Logic Pro, Adobe Creative Cloud, Java, Html, Css |
 |||
+# Appendix
+## Projects
+### [Create Your Own Reality (Exhibition)](https://github.com/wilhelmli/wilhelmli.github.io/wiki/Create-Your-Own-Reality)
+An interactive art show during September 20th to 30th of 2019 at the University of Victoria, Canada
+
+### [HALT CREATION](https://github.com/wilhelmli/wilhelmli.github.io/wiki/HALT-CREATION)
+A design and manufacturing consulting company. Our mission is to redefine standard procedures of product development cycle.
+
+## Awards/ Scholarships
+2019
+ - Student Activity Grant, Office Of Student Life, University of Victoria
+
+## Noble Travels
+`Amsterdam|Barcelona|Berlin|Cologne|Geneva|Guangzhou|Hongkong|Kassel|Leipzig|Milan|Monaco|Munich|Nice|Paris|Pisa|Prague|Rome|Rotterdam|Shanghai|The Hague|Valencia|Venice`
