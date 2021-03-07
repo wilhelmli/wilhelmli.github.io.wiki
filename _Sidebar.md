@@ -4,7 +4,7 @@
 
 **Born**
 
-July 28, 1997 (age 23) [Lianjiang](https://en.wikipedia.org/wiki/Lianjiang,_Guangdong), China
+July 28, 1997 (age 23) [Guangdong](https://en.wikipedia.org/wiki/Guangdong), China
 
 **Nationality**
 
