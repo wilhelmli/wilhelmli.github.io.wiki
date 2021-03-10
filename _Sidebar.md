@@ -1,6 +1,6 @@
 # **Li Haojiang**
 
-<a href="https://willi.uk"><img align="" width="300" alt="Li in 2020" title="Li in 2020" src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/Wiki/IMG_8155.jpg"></a>
+<a href="https://willi.uk"><img align="" width="300" alt="Li in 2020" title="Li in 2020" src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/Wiki/wilhelm_2020_sfu.png"></a>
 
 **Born**
 
