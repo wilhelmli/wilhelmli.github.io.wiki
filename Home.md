@@ -10,7 +10,7 @@ Currently, Li is residing in [Brandenburg, Germany](https://en.wikipedia.org/wik
 [Curriculum Vitae (CV)](https://github.com/wilhelmli/wilhelmli.github.io/wiki/CV-(Curriculum-Vitae)) • [Website](https://willi.uk)
 ***
 
-### Wikipedia available in
+### Bio available in
 [中文](https://github.com/wilhelmli/wilhelmli.github.io/wiki/cn) • 
 [English](https://github.com/wilhelmli/wilhelmli.github.io/wiki/en) • 
 [Français](https://github.com/wilhelmli/wilhelmli.github.io/wiki/fr) • 
