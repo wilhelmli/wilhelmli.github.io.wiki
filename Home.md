@@ -11,6 +11,7 @@ Currently, Li is residing in [Brandenburg, Germany](https://en.wikipedia.org/wik
 ***
 
 ### Wikipedia available in
+[中文](https://github.com/wilhelmli/wilhelmli.github.io/wiki/cn) • 
 [English](https://github.com/wilhelmli/wilhelmli.github.io/wiki/en) • 
 [Français](https://github.com/wilhelmli/wilhelmli.github.io/wiki/fr) • 
 [Italiano](https://github.com/wilhelmli/wilhelmli.github.io/wiki/it) • 
